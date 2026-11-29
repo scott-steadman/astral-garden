@@ -1,6 +1,6 @@
 # My Stories: the Astral Garden
 
-Fiction set in **the Astral Garden**, a fantasy multiverse Scott designed. It mashes up D&D 5e with the post-scarcity flavor of Iain Banks' Culture: gods are gardeners who seed planes with races, souls are sovereign, ensouled ships carry the Astral Federation's Fleet across the astral sea, and devils and demons fight an endless Blood War. The running theme is **the role of reason in a world of magic**: problems get solved by someone understanding how a thing works.
+Fiction set in **the Astral Garden**, a fantasy multiverse Scott designed. It mashes up D&D 5e with the post-scarcity flavor of Iain Banks' Culture: gods are gardeners who seed planes with races, souls are sovereign, ensouled ships carry the Astral Federation's Fleet across the astral sea, and devils and demons fight an endless Blood War. Each story's theme is left to its author.
 
 The goal of the project is for AI (Claude and others) to write stories Scott wants to read, consistent with the world as designed.
 

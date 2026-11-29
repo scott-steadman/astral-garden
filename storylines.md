@@ -4,7 +4,7 @@ How stories in the Astral Garden are written: guidance for every storyline, open
 
 ## Guidance for every storyline
 
-- Theme: **the role of reason in a world of magic.** Problems are solved by someone understanding how a thing works, not only by hitting harder.
+- Theme: **the author's choice.** Each story or episode picks its own.
 - Craft: every scene advances the story and is interesting on its own; long sentences slow pace, short ones speed it; flashbacks and introspection slow pace.
 - Point of view: each storyline (and format) chooses its own, recorded in its `storyline.md` file.
 - The bible is for the writer, not the characters. Its facts shape events, but most are unknown in-world. Characters learn them only from evidence, and may hold partial or wrong theories. Unless the storyline file lists a fact as known, no one states it as settled, and neither does the narration.

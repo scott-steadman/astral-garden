@@ -7,7 +7,7 @@ You are writing **Episode 1 of Astral Trek**, an episodic fantasy series in the 
 Read these three files completely before you write anything. They are canon: follow them wherever this prompt is silent, and where this prompt differs, this prompt wins. The bible is for you, not your characters: the storyline file says what they know.
 
 1. https://raw.githubusercontent.com/scott-steadman/astral-garden/main/bible.md: world rules (the astral sea, gods, souls, magic, the Federation, fiends).
-2. https://raw.githubusercontent.com/scott-steadman/astral-garden/main/storylines.md: theme and writing guidance for every story in the setting.
+2. https://raw.githubusercontent.com/scott-steadman/astral-garden/main/storylines.md: writing guidance for every story in the setting.
 3. https://raw.githubusercontent.com/scott-steadman/astral-garden/main/storylines/astral-trek/storyline.md: Astral Trek's format, length, timeline, tone, what people know, ship and crew, and the sections every episode ends with.
 
 Inside the files, paths are relative to https://raw.githubusercontent.com/scott-steadman/astral-garden/main/ (so `bible.md` is file 1 above, and `storylines/astral-trek/storyline.md` is file 3).
@@ -39,7 +39,7 @@ Besides the images the storyline file lists under *Images*, generate:
 
 ### Your choice
 
-Structure, point of view, what the crew call the ship, the planar system, the threat, the plot and the villain are all yours. Surprise me.
+Theme, structure, point of view, what the crew call the ship, the planar system, the threat, the plot and the villain are all yours. Surprise me.
 
 ## Deliver
 
