@@ -79,7 +79,7 @@ No arcs yet.
 
 ## Images
 
-Every episode comes with these images, in one consistent art style. Each must match what the story says about its subject. Where this file links to an image of a character, the ship, the door or the bridge, read its path against the base URL in the prompt, match that look and style, and give the image to your image tool as a reference if it accepts one. The door varies by design, so use its linked image only for the gold and the art style.
+Every episode comes with these images, in one consistent art style. Each must match what the story says about its subject. Where this file links to an image of a character, the door or the bridge, read its path against the base URL in the prompt, match that look and style, and give the image to your image tool as a reference if it accepts one. The door varies by design, so use its linked image only for the gold and the art style.
 
 - **Cover**: a cover image for the episode, showing its title.
 - **Every section**: one image for each section, scene or chapter of the story, shown at its start.
@@ -144,7 +144,7 @@ Name each plot (A-plot, B-plot, and so on) with a one-line summary. Under each, 
 
 A table with one row per image:
 
-- File: `cover.png`, `section-<NN>-<slug>.png` (numbered in story order), `door.png`, `ship.png`, `character-<name>.png` or `scene-<slug>.png`
+- File: `cover.png`, `section-<NN>-<slug>.png` (numbered in story order), `door.png`, `character-<name>.png` or `scene-<slug>.png`
 - Subject: what it shows, and for a section or scene, where it falls in the story
 - Status: generated or not generated
 - Prompt: the full prompt, complete enough to reuse on its own in another image tool

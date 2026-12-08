@@ -33,8 +33,6 @@ Keep the threat local to the planar system the episode visits: its origin and it
 
 Besides the images the storyline file lists under *Images*, generate:
 
-- **Every named character who appears on the page**: one image each.
-- **The ship**: from outside. If the story doesn't describe him, his look is your choice.
 - **The bridge**: make the first section's image show the bridge, or add a separate image of it if the story doesn't open there.
 
 ### Your choice

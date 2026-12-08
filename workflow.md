@@ -40,7 +40,7 @@ Claude reads the winner's end sections and gives Scott one checklist. Scott appr
 - **`storyline.md`**
   - An *Episodes* entry: title, logline, stardates, file.
   - **Characters to keep**: Claude proposes the recurring cast; Scott picks. Kept characters get entries built from *Character details*.
-  - **Images**: each kept character's entry links to their image, and the ship's section links to the ship and door images and to the best section image of the bridge, if there is one, so later writers can match them. Links use the kept file's path from the repo root (`storylines/astral-trek/episodes/01-the-golden-door-images/ship.png`).
+  - **Images**: each kept character's entry links to their image if the draft has one, and the ship's section links to the door image and to the best section image of the bridge, if there is one, so later writers can match them. Links use the kept file's path from the repo root (`storylines/astral-trek/episodes/01-the-golden-door-images/door.png`).
   - Storyline-only canon (planar systems, villains, gadgets), each in its own section.
   - *What people know*: facts the episode revealed move up the list.
   - **Arcs**: Claude suggests arcs from the open threads and from plots that span episodes; Scott approves.
@@ -52,4 +52,4 @@ Claude reads the winner's end sections and gives Scott one checklist. Scott appr
 
 ## 5. Prepare the next episode
 
-Claude updates `prompt.md` for the next episode (its number, the arc it continues, required characters and scenes, anything Scott wants to steer). It also updates the prompt's *Images* section: it drops anything already linked in the storyline file, asks only for named characters who have no linked image, and adds any one-off images Scott wants. Claude then updates `todo.md` and commits and pushes. Earlier prompts live on in git history.
+Claude updates `prompt.md` for the next episode (its number, the arc it continues, required characters and scenes, anything Scott wants to steer). It also updates the prompt's *Images* section: it drops anything already linked in the storyline file and adds any one-off images Scott wants. Claude then updates `todo.md` and commits and pushes. Earlier prompts live on in git history.
