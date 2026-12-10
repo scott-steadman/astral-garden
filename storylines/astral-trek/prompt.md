@@ -22,8 +22,8 @@ Make up everyone else: the captain and the ship's mascot (with the traits the st
 
 ### Scenes
 
-1. **Open with the captain's log**, dictated to the ship the way the storyline file describes.
-2. **Ship opens a portal** with his golden-door entrance (destination is your choice), wherever it serves the story best. Let characters react to it.
+- **Open with the captain's log.**
+- **Show how the captain's log is stored and how it reaches Fleet HQ**, in a line or two of the story. The method is your choice; the winning episode's becomes canon.
 
 ### Threat
 

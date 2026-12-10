@@ -8,7 +8,7 @@ The episodic storyline in the Astral Garden. Shared world rules live in `../../b
 - Tone: serious stakes, warm crew, regular humor (the mascot, and Ship's sense of humor, perhaps witty repartee between them). Not grimdark.
 - Timeline: the series begins in **year 1** of the Federation's calendar (stardates like 1.693; bible: Calendar). The Federation is young, so ensouled ships are rare and new. Ships use drones; there are no avatars yet.
 - Structure: Episodes usually open with a captain's log to set things up, but that is a habit, not a rule; vary it when another opening works better. Logs can also bridge scenes and carry exposition.
-- The captain's log: the captain dictates the entry to Ship, who may add a comment she didn't ask for. How logs are stored or reach the Fleet is up to the writer, if it's relevant.
+- The captain's log: how the captain records it, how it's stored and how it reaches Fleet HQ are the writer's choice.
 - Crew logs: anyone aboard can dictate a log to Ship at any time. They're private unless the speaker or Fleet rules say otherwise, so Ship may hear things he can't repeat.
 - Ship's own log: an occasional option, but not the episode's opening.
 - Quiet circle (storyline-specific): doesn't exist yet.
@@ -34,9 +34,9 @@ As episodes reveal facts, they move up this list.
 - Ensouled vessel; formerly a male sea-elf bard (College of Whispers). He enjoyed being a spy and has no wish to leave that life behind.
 - New to being a ship. He has a sense of humor. The rest of his personality is the writer's choice. Decide how long he lived before joining only if it's relevant to the story (a young soul and an old one would behave very differently). Speaks aloud. Doesn't need to sleep.
 - Plays music, including *Orlalassar's Battle Theme* (all action) and *Oribella's Theme* (tragic undertone). Keeps his bawdy songs to the tavern, at the captain's request.
-- Former adventuring companions: Orlalassar Fhargarthost, a male gold dragonborn paladin (Oath of Devotion); Romain Distantbinder, a male human druid; and Oribella, a female halfling rogue (Scout). Their fates and his history with them are not yet decided: don't establish them. He may mention the companions, but don't say what became of them.
+- Former adventuring companions: Orlalassar Fhargarthost, a male bronze dragonborn paladin (Oath of Devotion); Romain Distantbinder, a male human druid; and Oribella, a female halfling rogue (Scout). Their fates and his history with them are not yet decided: don't establish them. He may mention the companions, but don't say what became of them.
 - What the crew call him (Ship, his name, initials, a nickname) is a storyline choice, not yet made. "Ship" in these files is only shorthand. The writer of Episode 1 picks, and the winning draft's choice becomes canon.
-- At the destination, his portals open as a point of light, sometimes with musical accompaniment, that stretches into a line, then a rectangle, then a tall ornate golden door. The door is a bard's entrance, and he dresses it for the room. The gold and the opening sequence never change, but its ornament, scale and music change with whoever is watching and with his mood: flattering, teasing, solemn, or rough when he's in a hurry. He can also make it stealthy: small, dim, silent and unadorned, though still gold and still visible to anyone looking in the right place. He's very good at it and doesn't mind doing it. Otherwise, the door always shows something of his sea-elf past and usually carries some touch of his humor. The details are the writer's choice. On the ship's side, the portal is a plain opening.
+- At the destination, his portals are ornate. Their shape and how they open are the writer's choice. A portal is a bard's entrance, and he dresses it for the room. Its ornament, scale and music change with whoever is watching and with his mood: flattering, teasing, solemn, or rough when he's in a hurry. He can also make one stealthy: small, dim, silent and unadorned, though still visible to anyone looking in the right place. He's very good at it and doesn't mind doing it. Otherwise, the portal always shows something of his sea-elf past and usually carries some touch of his humor. The details are the writer's choice. On the ship's side, it is a plain opening.
 - Runs most operations himself, so the bridge is usually empty except for the captain; full complement only for coordinated operations.
 - Locations: bridge (outer ring of stations facing a central **scryer**), one room that serves as the captain's ready room, council chamber and briefing room, tavern, infirmary, druid grove, workshops, quarters, a shrine. Feel free to make up any other ship locations. Describe the ship's appearance only if it's relevant to the story.
 
@@ -75,15 +75,15 @@ No arcs yet.
 
 ## Open questions
 
-- **Settled by the Episode 1 winner:** what the crew call Ship; his personality; any new locations; and his age and appearance if the story establishes them.
+- **Settled by the Episode 1 winner:** what the crew call Ship; how the captain's log is stored and reaches Fleet HQ; his personality; any new locations; and his age and appearance if the story establishes them.
 
 ## Images
 
-Every episode comes with these images, in one consistent art style. Each must match what the story says about its subject. Where this file links to an image of a character, the door or the bridge, read its path against the base URL in the prompt, match that look and style, and give the image to your image tool as a reference if it accepts one. The door varies by design, so use its linked image only for the gold and the art style.
+Every episode comes with these images, in one consistent art style. Each must match what the story says about its subject. Where this file links to an image of a character, the portal or the bridge, read its path against the base URL in the prompt, match that look and style, and give the image to your image tool as a reference if it accepts one. The portal varies by design, so use its linked image only for the art style.
 
 - **Cover**: a cover image for the episode, showing its title.
 - **Every section**: one image for each section, scene or chapter of the story, shown at its start.
-- **The dimension door**: the ship's golden door as it appears in this episode, at its destination, if he opens one.
+- **The portal**: the ship's portal as it appears in this episode, at its destination, if he opens one.
 - **Anything else**: any other moment you think an image would improve.
 - **Whatever the prompt adds**: the prompt's own *Images* section lists more for this episode.
 
@@ -144,7 +144,7 @@ Name each plot (A-plot, B-plot, and so on) with a one-line summary. Under each, 
 
 A table with one row per image:
 
-- File: `cover.png`, `section-<NN>-<slug>.png` (numbered in story order), `door.png`, `character-<name>.png` or `scene-<slug>.png`
+- File: `cover.png`, `section-<NN>-<slug>.png` (numbered in story order), `portal.png`, `character-<name>.png` or `scene-<slug>.png`
 - Subject: what it shows, and for a section or scene, where it falls in the story
 - Status: generated or not generated
 - Prompt: the full prompt, complete enough to reuse on its own in another image tool

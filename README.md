@@ -15,7 +15,7 @@ The goal of the project is for AI (Claude and others) to write stories Scott wan
 | `storylines/astral-trek/storyline.md` | Astral Trek's own notes: format, tone, what people know, ship, captain and mascot traits, arcs, end-of-episode sections. |
 | `storylines/astral-trek/prompt.md` | The prompt for the next episode. An AI fetches it by GitHub URL; it points the AI at the bible and storyline files and holds only what is specific to that episode. |
 | `storylines/astral-trek/drafts/` | Candidate episode drafts, one per AI run. Save a new one as `new.md`; Claude renames it `NN-model.md` (e.g. `01-claude-opus-5-5.md`). The chosen one is a symlink into `episodes/`. See `workflow.md`. |
-| `storylines/astral-trek/episodes/` | Episodes Scott keeps, named `NN-title-slug.md` (e.g. `01-the-golden-door.md`). The chosen draft moves here; a symlink to it stays in `drafts/`. |
+| `storylines/astral-trek/episodes/` | Episodes Scott keeps, named `NN-title-slug.md` (e.g. `01-the-first-portal.md`). The chosen draft moves here; a symlink to it stays in `drafts/`. |
 | `todo.md` | Scott's open decisions and review passes. |
 | `memory/` | Project memory: facts and preferences a new AI session needs. Start with `memory/README.md`. |
 | `CLAUDE.md` | Instructions for AI agents working in this repo. |
